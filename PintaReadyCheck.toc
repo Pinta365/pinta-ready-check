@@ -1,4 +1,4 @@
-## Interface: 120105
+## Interface: 120107
 ## Name: PintaReadyCheck
 ## Title: |cff45D388Pinta Ready Check|r
 ## Notes: Shows consumable buff status (Flask, Food, Rune, Weapon) for group members during ready checks.
